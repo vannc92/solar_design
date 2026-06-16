@@ -1,5 +1,11 @@
 # solar_core — Lõi thiết kế nhà máy điện mặt trời
 
+[![CI](https://github.com/vannc92/solar_design/actions/workflows/ci.yml/badge.svg)](https://github.com/vannc92/solar_design/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.11%2B-blue)
+![License](https://img.shields.io/badge/license-Proprietary-red)
+
+> Quy trình đóng góp: [`CONTRIBUTING.md`](CONTRIBUTING.md) · Kế hoạch đầu việc: [`docs/BACKLOG.md`](docs/BACKLOG.md)
+
 Công cụ tự động hóa thiết kế nhà máy điện mặt trời **mặt đất**: bố trí dàn pin (2D),
 phân tích địa hình (3D), định tuyến cáp, bóc tách khối lượng (BOM), kiểm tra tuân thủ
 QCVN/IEC, tích hợp **Civil 3D** (LandXML vào · DXF/DWG ra) và **PVsyst** (.HOR/scene).

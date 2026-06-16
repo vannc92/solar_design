@@ -5,6 +5,7 @@ Giá trị có thể override qua biến môi trường (xem .env.example) — �
 
 ROADMAP: G1.0.
 """
+
 from __future__ import annotations
 
 import os
@@ -23,7 +24,7 @@ class Defaults:
 
     # Hình học
     geom_tolerance_m: float = 1e-6
-    setback_m: float = 5.0              # khoảng lùi mặc định so với ranh
+    setback_m: float = 5.0  # khoảng lùi mặc định so với ranh
 
     # Địa hình (P1)
     slope_limit_ew_pct: float = 8.5

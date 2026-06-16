@@ -5,6 +5,7 @@ Khung tối thiểu: health-check + endpoint /layout (G1.0). Chạy:
 
 ROADMAP: G1.0 (nối UI hiện tại gọi backend). Trạng thái: SKELETON.
 """
+
 from __future__ import annotations
 
 from fastapi import FastAPI

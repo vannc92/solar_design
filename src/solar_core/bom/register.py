@@ -5,6 +5,7 @@ Drawing register (ma/ten/cap/trang thai) cho 21 hang muc + gop khoi luong Nhom C
 ROADMAP: P5 (Nhom B). Xem docs/ROADMAP.md & docs/DATA_MODEL.md.
 Trang thai: STUB -- khung chuyen nghiep, chua hien thuc.
 """
+
 from __future__ import annotations
 
 

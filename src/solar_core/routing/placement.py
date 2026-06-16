@@ -5,6 +5,7 @@ G1.1: cluster rang buoc kW + tranh exclusion (so bo) + uoc luong chieu dai cap t
 ROADMAP: G1.1 / P2*. Xem docs/ROADMAP.md & docs/DATA_MODEL.md.
 Trang thai: STUB -- khung chuyen nghiep, chua hien thuc.
 """
+
 from __future__ import annotations
 
 

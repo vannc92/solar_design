@@ -1,4 +1,5 @@
 """Test khung cho mô hình dữ liệu (G1.0)."""
+
 from __future__ import annotations
 
 from solar_core import __version__, model

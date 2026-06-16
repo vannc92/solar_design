@@ -5,6 +5,7 @@ Pack table tren mask dia hinh (P1), pitch bien thien bu doc, metaheuristic (SA/G
 ROADMAP: P3. Xem docs/ROADMAP.md & docs/DATA_MODEL.md.
 Trang thai: STUB -- khung chuyen nghiep, chua hien thuc.
 """
+
 from __future__ import annotations
 
 

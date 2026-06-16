@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Kế hoạch & lộ trình
+    url: https://github.com/vannc92/solar_design/blob/main/docs/ROADMAP.md
+    about: Xem ROADMAP (2 giai đoạn) và BACKLOG trước khi tạo issue mới.

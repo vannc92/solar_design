@@ -5,6 +5,7 @@ Dem module/table/inverter/combiner/MV; DC/AC; GCR; dien tich; chu vi hang rao; t
 ROADMAP: G1.2. Xem docs/ROADMAP.md & docs/DATA_MODEL.md.
 Trang thai: STUB -- khung chuyen nghiep, chua hien thuc.
 """
+
 from __future__ import annotations
 
 

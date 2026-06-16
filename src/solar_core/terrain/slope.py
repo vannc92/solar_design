@@ -5,6 +5,7 @@ Tinh slope (%) & aspect moi mat/o; raster hoa heatmap; loc gradeable mask (E-W <
 ROADMAP: P1. Xem docs/ROADMAP.md & docs/DATA_MODEL.md.
 Trang thai: STUB -- khung chuyen nghiep, chua hien thuc.
 """
+
 from __future__ import annotations
 
 

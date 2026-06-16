@@ -8,6 +8,7 @@ Tổ chức theo 2 giai đoạn thiết kế (xem docs/ROADMAP.md):
 
 Mô hình dữ liệu chung ở `solar_core.model`.
 """
+
 from __future__ import annotations
 
 __version__ = "0.1.0"

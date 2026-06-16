@@ -5,6 +5,7 @@ Chon gauge theo sut ap (DC <= 3%, AC <= 1.5%) + ampacity (IEC 60287). Noi skill 
 ROADMAP: P2*. Xem docs/ROADMAP.md & docs/DATA_MODEL.md.
 Trang thai: STUB -- khung chuyen nghiep, chua hien thuc.
 """
+
 from __future__ import annotations
 
 

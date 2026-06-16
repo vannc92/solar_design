@@ -5,6 +5,7 @@ Quy doi CRS (VN2000/UTM) qua pyproj; suy lat/long tu centroid cho pvlib; unit_sc
 ROADMAP: G1.0. Xem docs/ROADMAP.md & docs/DATA_MODEL.md.
 Trang thai: STUB -- khung chuyen nghiep, chua hien thuc.
 """
+
 from __future__ import annotations
 
 

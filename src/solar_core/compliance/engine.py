@@ -5,6 +5,7 @@ Nap standards/registry.json + <SLUG>/rules.json; CHI thuc thi rule status='verif
 ROADMAP: G1.3 (xuyen suot). Xem docs/ROADMAP.md & docs/DATA_MODEL.md.
 Trang thai: STUB -- khung chuyen nghiep, chua hien thuc.
 """
+
 from __future__ import annotations
 
 

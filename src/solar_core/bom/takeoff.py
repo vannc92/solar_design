@@ -5,6 +5,7 @@ Coc theo reveal, thep ket cau (kg), cap theo gauge&length, dao ranh/ong luon, sa
 ROADMAP: P5. Xem docs/ROADMAP.md & docs/DATA_MODEL.md.
 Trang thai: STUB -- khung chuyen nghiep, chua hien thuc.
 """
+
 from __future__ import annotations
 
 

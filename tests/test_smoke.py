@@ -1,4 +1,5 @@
 """Smoke test: mọi sub-package import được (khung không vỡ)."""
+
 from __future__ import annotations
 
 import importlib

@@ -5,6 +5,7 @@ Doc Parcel/Boundary + Alignment (G1.0) va Surface TIN <Pnts>/<Faces> (P1). LandX
 ROADMAP: G1.0 / P1. Xem docs/ROADMAP.md & docs/DATA_MODEL.md.
 Trang thai: STUB -- khung chuyen nghiep, chua hien thuc.
 """
+
 from __future__ import annotations
 
 

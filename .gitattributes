@@ -1,0 +1,38 @@
+# Chuẩn hoá line-ending: mọi file text dùng LF trong repo (sửa cảnh báo LF->CRLF).
+* text=auto eol=lf
+
+# Source & text ép LF
+*.py    text eol=lf
+*.pyi   text eol=lf
+*.md    text eol=lf
+*.txt   text eol=lf
+*.json  text eol=lf
+*.toml  text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.cfg   text eol=lf
+*.ini   text eol=lf
+*.html  text eol=lf
+*.css   text eol=lf
+*.js    text eol=lf
+.gitignore     text eol=lf
+.gitattributes text eol=lf
+Makefile       text eol=lf
+
+# Script Windows giữ CRLF
+*.bat   text eol=crlf
+*.ps1   text eol=crlf
+
+# Nhị phân — không đụng EOL, không diff
+*.dwg   binary
+*.dxf   binary
+*.tif   binary
+*.tiff  binary
+*.las   binary
+*.laz   binary
+*.xlsx  binary
+*.xls   binary
+*.png   binary
+*.jpg   binary
+*.pdf   binary
+*.npz   binary
