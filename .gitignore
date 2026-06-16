@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Test & type
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Môi trường
+.env
+
+# Dữ liệu lớn (giữ data/samples/README + .gitkeep, bỏ file nặng)
+data/samples/*
+!data/samples/.gitkeep
+!data/samples/README.md
+*.dwg
+*.las
+*.laz
+*.tif
+*.tiff
+
+# Tạm
+_scaffold.py
+_xlsx_dump.txt
+*.tmp

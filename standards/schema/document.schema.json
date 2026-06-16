@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "document.schema.json",
+  "title": "Standard Document (lớp văn bản tra cứu)",
+  "type": "object",
+  "required": ["standard", "title", "sections"],
+  "properties": {
+    "standard": { "type": "string", "description": "Mã văn bản, vd 'QCVN 26:2025/BCT'" },
+    "title": { "type": "string" },
+    "issuer": { "type": "string", "description": "Cơ quan ban hành, vd 'Bộ Công Thương'" },
+    "type": { "type": "string", "enum": ["QCVN", "TCVN", "IEC", "TT", "ND", "OTHER"] },
+    "effective_date": { "type": "string", "format": "date" },
+    "source_pdf": { "type": "string", "description": "Tên file PDF gốc trong source/" },
+    "ingested": { "type": "string", "format": "date-time" },
+    "preamble": { "type": "array", "items": { "type": "string" } },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title"],
+        "properties": {
+          "id": { "type": "string", "description": "Số điều khoản, vd '1.8.3' hoặc 'PL.A'" },
+          "depth": { "type": "integer", "minimum": 1 },
+          "title": { "type": "string" },
+          "paras": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "code": "QCVN 26:2025/BCT",
+  "title": "Quy chuẩn kỹ thuật quốc gia về Kỹ thuật điện - Hệ thống lưới điện",
+  "issuer": "Bộ Công Thương",
+  "type": "QCVN",
+  "effective_date": "2026-06-01",
+  "scope": "Kỹ thuật điện - hệ thống lưới điện đến cấp điện áp 500 kV",
+  "domain": ["grid", "mv", "hv", "substation", "connection"],
+  "source_pdf": "source/QCVN-26-2025-BCT.pdf",
+  "ingest_pipeline": "PDF → extracted_text.txt → parse_qcvn.py → sections.json → tools/build_document_json.py → document.json",
+  "origin": "qcvn26_app (sections.json)",
+  "note": "Lưu ý: đây là văn bản về HỆ THỐNG LƯỚI ĐIỆN. Văn bản 'An toàn điện' là QCVN 25:2025/BCT (khác)."
+}

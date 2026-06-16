@@ -1,0 +1,70 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "solar-core"
+version = "0.1.0"
+description = "Lõi tính toán thiết kế nhà máy điện mặt trời mặt đất — bố trí 2D, địa hình 3D, định tuyến cáp, BOM, tích hợp Civil 3D & PVsyst."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary" }
+authors = [{ name = "NC Van" }]
+keywords = ["solar", "pv", "layout", "civil3d", "dxf", "landxml"]
+
+# Phụ thuộc cơ bản (đủ cho GĐ1: I/O 2D + rải lưới + BOM chính)
+dependencies = [
+    "numpy>=1.26",
+    "shapely>=2.0",
+    "pyproj>=3.6",
+    "ezdxf>=1.1",
+    "pandas>=2.1",
+    "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+# GĐ2 & dịch vụ — cài theo nhu cầu để base nhẹ
+terrain = ["rasterio>=1.3", "scipy>=1.11"]
+routing = ["networkx>=3.2", "ortools>=9.8"]
+solar = ["pvlib>=0.10"]
+pdf = ["reportlab>=4.0"]
+api = ["fastapi>=0.110", "uvicorn>=0.27", "pydantic>=2.6"]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=4.1",
+    "ruff>=0.3",
+    "mypy>=1.9",
+]
+all = [
+    "rasterio>=1.3", "scipy>=1.11", "networkx>=3.2", "ortools>=9.8",
+    "pvlib>=0.10", "reportlab>=4.0", "fastapi>=0.110", "uvicorn>=0.27",
+    "pydantic>=2.6",
+]
+
+[project.urls]
+Documentation = "file://./docs/ROADMAP.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/solar_core"]
+
+# --- Công cụ ---------------------------------------------------------------
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+src = ["src", "tests"]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+mypy_path = "src"
+packages = ["solar_core"]
+ignore_missing_imports = true
+warn_unused_ignores = true

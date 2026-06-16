@@ -1,0 +1,59 @@
+{
+  "library_version": "0.1",
+  "updated": "2026-06-13",
+  "standards": [
+    {
+      "code": "QCVN 26:2025/BCT",
+      "slug": "QCVN_26_2025_BCT",
+      "title": "Kỹ thuật điện - Hệ thống lưới điện",
+      "issuer": "Bộ Công Thương",
+      "type": "QCVN",
+      "domain": ["grid", "mv", "hv", "substation", "connection"],
+      "effective_date": "2026-06-01",
+      "status": "active",
+      "document": "QCVN_26_2025_BCT/document.json",
+      "rules": "QCVN_26_2025_BCT/rules.json",
+      "source": "QCVN_26_2025_BCT/source/QCVN-26-2025-BCT.pdf",
+      "ingest_status": { "document": "loaded", "rules": "draft" }
+    },
+    {
+      "code": "QCVN 06:2022/BXD",
+      "slug": "QCVN_06_2022_BXD",
+      "title": "An toàn cháy cho nhà và công trình",
+      "issuer": "Bộ Xây dựng",
+      "type": "QCVN",
+      "domain": ["fire", "road", "station_spacing", "bess", "setback"],
+      "effective_date": "2023-01-16",
+      "status": "planned",
+      "document": null,
+      "rules": null,
+      "ingest_status": { "document": "todo", "rules": "todo" }
+    },
+    {
+      "code": "QCVN 25:2025/BCT",
+      "slug": "QCVN_25_2025_BCT",
+      "title": "An toàn điện",
+      "issuer": "Bộ Công Thương",
+      "type": "QCVN",
+      "domain": ["safety", "grounding", "clearance", "signage"],
+      "effective_date": "2025-08-08",
+      "status": "planned",
+      "document": null,
+      "rules": null,
+      "ingest_status": { "document": "todo", "rules": "todo" }
+    },
+    {
+      "code": "Thông tư 05/2025/TT-BCT",
+      "slug": "TT_05_2025_BCT",
+      "title": "Quy định hệ thống truyền tải điện, phân phối điện và đo đếm điện năng",
+      "issuer": "Bộ Công Thương",
+      "type": "TT",
+      "domain": ["grid_code", "connection", "metering", "power_quality"],
+      "effective_date": "2025-02-01",
+      "status": "planned",
+      "document": null,
+      "rules": null,
+      "ingest_status": { "document": "todo", "rules": "todo" }
+    }
+  ]
+}

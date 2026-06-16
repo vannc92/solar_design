@@ -1,0 +1,57 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "rules.schema.json",
+  "title": "Compliance Rules (lớp luật máy thực thi)",
+  "type": "object",
+  "required": ["standard", "rules"],
+  "properties": {
+    "standard": { "type": "string", "description": "Mã văn bản nguồn" },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "clause_ref", "title", "category", "enforcement", "status"],
+        "properties": {
+          "id": { "type": "string", "description": "Mã luật duy nhất, vd 'Q26-CLR-001'" },
+          "clause_ref": { "type": "string", "description": "id điều khoản trong document.json (truy vết)" },
+          "title": { "type": "string" },
+          "description": { "type": "string" },
+          "category": {
+            "type": "string",
+            "enum": ["geometric", "electrical", "checklist"],
+            "description": "geometric=ràng buộc hình học; electrical=tham số điện; checklist=phi hình học"
+          },
+          "applies_to": {
+            "type": "array",
+            "description": "Loại thực thể bị áp",
+            "items": {
+              "type": "string",
+              "enum": ["table", "road", "station", "inverter", "mv_line", "substation",
+                        "cable", "boundary", "bess", "fence", "grounding", "project"]
+            }
+          },
+          "parameter": { "type": "string", "description": "Tên đại lượng, vd 'fire_road_width'" },
+          "operator": { "type": "string", "enum": [">=", "<=", "==", ">", "<", "in", "exists"] },
+          "value": { "description": "Giá trị ngưỡng (số hoặc list)" },
+          "unit": { "type": "string", "description": "vd 'm', 'kV', 'm2'" },
+          "condition": { "type": "string", "description": "Điều kiện áp dụng, vd 'voltage_kv >= 110'" },
+          "enforcement": {
+            "type": "string",
+            "enum": ["hard", "soft", "report"],
+            "description": "hard=chặn layout; soft=cảnh báo; report=chỉ đưa vào checklist"
+          },
+          "severity": { "type": "string", "enum": ["mandatory", "recommended"] },
+          "source_quote": { "type": "string", "description": "Trích nguyên văn ngắn để đối chiếu" },
+          "effective_date": { "type": "string", "format": "date" },
+          "version": { "type": "string" },
+          "status": {
+            "type": "string",
+            "enum": ["draft", "verified"],
+            "description": "Engine CHỈ thực thi luật 'verified'"
+          },
+          "note": { "type": "string" }
+        }
+      }
+    }
+  }
+}
